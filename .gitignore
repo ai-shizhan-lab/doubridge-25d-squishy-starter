@@ -1,0 +1,12 @@
+# Platform SDK & CLI cache (generated locally by douyin-interact-bridge-cli)
+**/douyin-interact-bridge-sdk.js
+**/.douyin-interact-bridge-cli/
+**/.dy/
+dist/
+*.zip
+
+# Python & OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
